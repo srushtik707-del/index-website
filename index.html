@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Index</title>
+        <meta name="viewport" content="width=device-width" initial-scale="1.0">
+        <style>
+            body
+            {
+                font-family:Arial,sans-serif;
+                padding: 10px;
+                background-color: white;
+            }
+            .container
+            {
+                width: 100%;
+                border: 2px solid black;
+            }
+            .header
+            {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px;
+                border-bottom: 2px solid black;
+                border-right: 2px solid black;
+                border-left: 2px solid black;
+                background-color: rgb(207, 118, 118);
+            }
+            .logo
+            {
+                width: 60px;
+                height: 60px;
+                background: rgb(22, 22, 21);
+                text-align: center;
+                line-height: 60px;
+            }
+            
+            .menu
+            {
+                width: 600px;
+                height: 60px;
+                text-align: center;
+                line-height: 40px;
+            }
+            .menu li
+            {
+                display: inline-block;
+                margin-left:20px ;
+            }
+            .menu a
+            {
+                text-decoration: none;
+                color: rgb(214, 200, 200);
+                font-weight: bold;
+                font-size: 20px;
+            }
+            .menu a:hover
+            {
+                color:orange;
+            }
+            .banner
+            {
+                height: 360px;
+                width:  1450px;
+                border-bottom: 2px solid black;
+                border-left: 2px solid black;
+                border-right: 2px solid black;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-size: 24px;
+            }
+            .content
+            {
+                display: flex;
+                padding: 20px;
+                gap:20px;
+                border-bottom: 2px solid black;
+                border-left: 2px solid black;
+                border-right: 2px solid black;
+            }
+            .left
+            {
+                width: 30%;
+                background-color:cornsilk;
+            }
+            .small-box
+            {
+                height: 120px;
+                border: 2px solid black;
+                margin-bottom: 20px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .right
+            {
+                width: 70%;
+                border: 2px solid black;
+                min-height: 260px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color:cornsilk
+            }
+            .images
+            {
+                width: 70%;
+                height:260px ;
+            }
+            .Footer-Boxes
+            {
+                display: flex;
+                justify-content: space-around;
+                padding: 20px;
+                border-bottom: 2px solid black;
+                border-left: 2px solid black;
+                border-right: 2px solid black;
+            }
+            .Footer-Box
+            {
+                width: 22%;
+                height: 120px;
+                border: 2px solid black;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color: rgb(214, 199, 138);
+                flex-direction: column;
+            }
+            .copyright
+            {
+                display: flex;
+                justify-content: space-around;
+                padding: 20px;
+                border-bottom: 2px solid black;
+                border-left: 2px solid black;
+                border-right: 2px solid black;
+            }
+            .bx
+            {
+                text-align: center;
+            }
+            .bx1
+            {
+                text-align: center;
+            }
+            .bx2
+            {
+                text-align: center;
+            }
+            .bx3
+            {
+                text-align: center;
+            }
+            @media(max-width:760px)
+            {
+                .content
+                {
+                    flex-direction: column;
+                }
+                .left,
+                .right
+                {
+                    width: 100%;
+                }
+                .Footer-Boxes
+                {
+                    flex-wrap: wrap;
+                    gap: 15px;
+                }
+                .Footer-Box
+                {
+                    width: 48%;
+                }
+            }
+
+            @media(max-width:480px)
+            {
+                .header
+                {
+                    flex-direction: column;
+                }
+                .menu
+                {
+                    width: 100%;
+                }
+                .Footer-Box
+                {
+                    width: 100%;
+                }
+                .banner
+                {
+                    height: 360%;
+                    font-size: 18px;
+                }
+            }
+            
+        </style>
+    </head>
+    <body>
+
+        <div class="container"></div>
+        <div class="header">
+            <div class="logo"><img src="logo.webp" alt="logo" width="60px" height="60px"></div>
+                         
+            <div class="menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="exclusive.html">Exclusive</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="banner"><img src="img2.jpeg" alt="img2" width="1450px" height="360px"> 
+            
+        </div>
+
+        <div class="content">
+            <div class="left">
+                <div class="small-box">Box1</div>
+                <div class="small-box">Box2</div>
+            </div>
+            <div class="right">
+                <div class="images"><img src="chocolate.jpg" alt="chocolate" width="90%" height="210px"> </div>
+                <div class="images"><img src="pastry.jpg" alt="pastry" width="90%" height="210px"></div>
+                <div class="images"><img src="cake.jpg" alt="cake" width="90%" height="210px"> </div>
+                <div class="images"><img src="cupcake.jpg" alt="cupcake" width="90%" height="210px"></div>
+            </div>
+        </div>
+
+        <div class="Footer-Boxes">
+            <div class="Footer-Box">
+               <div class="bx"><b> PREMIUM INGREDIENTS</b></h1>
+                <br><center>We use only the finest and freshest ingredients</center></br>
+               </div>
+            </div>
+
+            <div class="Footer-Box">
+                <div class="bx1"><b> BAKED FRESH DAILY</b></h1>
+                <br><center>Every item is baked fresh every single day</center></br>
+               </div>
+            </div>
+
+            <div class="Footer-Box">
+                <div class="bx2"><b> MADE WITH LOVE</b></h1>
+                <br><center>Crafted with passion and a touch of love</center></br>
+               </div>
+            </div>
+
+            <div class="Footer-Box">
+                <div class="bx3"><b> FAST DELIVERY</b></h1>
+                <br><center>Delivery happiness right to your door</center></br>
+               </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            @ 2026 Your Website Name
+        </div>
+    </body>
+</html>
